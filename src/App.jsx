@@ -602,7 +602,9 @@ export default function App() {
 
         {activeView === 'settings' ? (
           <SettingsView
-            initialTab={settingsTab}
+            key={`${settings.userName}-${settings.userEmail}`}
+            activeTab={settingsTab}
+            onTabChange={setSettingsTab}
             settings={settings}
             status={status}
             conversationCount={conversations.length}

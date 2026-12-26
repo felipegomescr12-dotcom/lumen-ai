@@ -23,7 +23,7 @@ const TABS = [
 ];
 
 export function SettingsView({
-  activeTab,
+  activeTab = 'appearance',
   onTabChange,
   settings,
   status,
